@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-   <em>Étudiant à l'université | Amateur d'Open Source</em>
+   <em>Étudiant à l'université du Limousin</em>
 </p>
 
 <hr/>
